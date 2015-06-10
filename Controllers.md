@@ -8,7 +8,7 @@ A simple page that describes how the controllers are laid out.
 | Left Joystick Down   |                              |                    |
 | Right Joystick       |                              |                    |
 | Right Joystick Down  |                              |                    |
-| D-Pad                |                              |                    |
+| D-Pad                | Change Pokemon               |                    |
 | A                    | Move 4                       | Confirm/Select     |
 | B                    | Move 2                       | Cancel             |
 | X                    | Move 3                       |                    |
@@ -26,10 +26,8 @@ A simple page that describes how the controllers are laid out.
 | Inputs               | In-Battle Controls           | Menu Controls      |
 | -------------------- |:----------------------------:| ------------------:|
 | Left Joystick        | Pokemon Movement             | Selection Highlight|
-| Left Joystick Down   |                              |                    |
 | Right Joystick       |                              |                    |
-| Right Joystick Down  |                              |                    |
-| D-Pad                |                              | Selection Highlight|
+| D-Pad                | Change Pokemon               | Selection Highlight|
 | A                    | Move 2                       | Confirm/Select     |
 | B                    | Move 4                       | Cancel             |
 | X                    | Move 1                       |                    |
