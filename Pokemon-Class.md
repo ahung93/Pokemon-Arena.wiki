@@ -1,0 +1,1 @@
+This page should detail how the Pokemon class is implemented as well as its purpose
