@@ -1,0 +1,1 @@
+The menu that appears when 'Pause' is triggered.
