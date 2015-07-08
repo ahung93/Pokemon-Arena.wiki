@@ -1,5 +1,23 @@
 This page is to indicate the kinds of calculations/functions required when the battle is in progress.
 
+Average Turn will be equal to 5 seconds
+
+# Update()
+
+1. checkHealth()
+    If Pokemon's health is greater than 0 do nothing, else trigger faint.
+
+2. checkStatus()
+    Every 5 seconds, if Paralyzed, deal paralysis state
+                     if Poisoned, deal poison damage
+                     if Burned, deal burn damage
+3. movePokemon()
+    Constantly move the pokemon.
+
+4. attackPokemon()
+    Trigger attacking animations. May or may not lock movement. 
+    Triggers cooldown timer and locks other moves.
+
 # Regular battle?
 1. Pokemon movement according to player joystick.
 
